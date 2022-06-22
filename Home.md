@@ -3,3 +3,27 @@ Welcome to the FAQ! For the questions, they are on their own separate pages just
 ## Credits
 
 This FAQ is mostly based upon the FAQ system used on [Moonlight's discord server](https://discord.gg/ekHGHcH8Af), just with a few of my touches.
+
+## Pages
+
+### General Questions
+
+- [Why doesn't Optifine work with Figura?](https://github.com/Slymeball/figura-faq/wiki/Why-doesn't-Optifine-work-with-Figura)
+- [Where can I find avatars to download?](https://github.com/Slymeball/figura-faq/wiki/Where-can-I-find-avatars-to-download)
+
+### Modelling Questions
+
+- [What part names should I use for my avatar?](https://github.com/Slymeball/figura-faq/wiki/What-part-names-should-I-use-for-my-avatar)
+- [How do I make my avatar glow?](https://github.com/Slymeball/figura-faq/wiki/How-do-I-make-my-avatar-glow)
+
+### Scripting Questions
+
+- [How do I hide the vanilla player model?](https://github.com/Slymeball/figura-faq/wiki/How-do-I-hide-the-vanilla-player-model)
+- [How do I make an animated texture?](https://github.com/Slymeball/figura-faq/wiki/How-do-I-make-an-animated-texture)
+- [I don't know how to code in Lua. How do I learn?](https://github.com/Slymeball/figura-faq/wiki/I-don't-know-how-to-code-in-Lua.-How-do-I-learn)
+- [My avatar always errors on the first line, despite the error occurring on a different line. Why is this?](https://github.com/Slymeball/figura-faq/wiki/My-avatar-always-errors-on-the-first-line,-despite-the-error-occurring-on-a-different-line.-Why-is-this)
+
+### Backend Questions
+
+- [I cannot connect to the backend! Is the backend down?](https://github.com/Slymeball/figura-faq/wiki/I-cannot-connect-to-the-backend!-Is-the-backend-down)
+- [Figura says there's "not enough space on server." What does this mean?](https://github.com/Slymeball/figura-faq/wiki/Figura-says-there's-%22not-enough-space-on-server.%22-What-does-this-mean)
