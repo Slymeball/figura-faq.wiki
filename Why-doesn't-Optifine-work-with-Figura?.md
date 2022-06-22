@@ -1,1 +1,1 @@
-Figura does not support Optifine because working with Optifine has become such a hassle that it isn't worth the time anymore. Instead, try some [Optifine alternatives](https://lambdaurora.dev/optifine_alternatives/ "Optifine_Alternatives").
+Figura does not support Optifine because working with Optifine has become such a hassle that it isn't worth the time anymore. Instead, try some [Optifine alternatives](https://lambdaurora.dev/optifine_alternatives).
