@@ -1,0 +1,1 @@
+To save space on the backend, Figura removes newlines and comments in your code. Use a local avatar instead to see what line your script errored on.
