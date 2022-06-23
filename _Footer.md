@@ -4,4 +4,4 @@
 
 -- Slyme
 
-##### This FAQ is licensed under the MIT License, mostly because I don't feel like using anything longer than two paragraphs.
+`This FAQ is licensed under the MIT License, mostly because I don't feel like using anything longer than two paragraphs.`
