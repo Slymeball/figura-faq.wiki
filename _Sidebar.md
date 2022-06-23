@@ -11,6 +11,7 @@
 - [How do I make an animated texture?](https://github.com/Slymeball/figura-faq/wiki/How-do-I-make-an-animated-texture%3F)
 - [I don't know how to code in Lua. How do I learn?](https://github.com/Slymeball/figura-faq/wiki/I-don't-know-how-to-code-in-Lua.-How-do-I-learn%3F)
 - [My avatar always errors on the first line, despite the error occurring on a different line. Why is this?](https://github.com/Slymeball/figura-faq/wiki/My-avatar-always-errors-on-the-first-line,-despite-the-error-occurring-on-a-different-line.-Why-is-this%3F)
+- [How do I use pings?](https://github.com/Slymeball/figura-faq/wiki/How-do-I-use-pings%3F)
 
 # Backend Questions
 - [I cannot connect to the backend! Is the backend down?](https://github.com/Slymeball/figura-faq/wiki/I-cannot-connect-to-the-backend!-Is-the-backend-down%3F)
