@@ -22,6 +22,7 @@ This FAQ is mostly based upon the FAQ system used on [Moonlight's discord server
 - [How do I make an animated texture?](https://github.com/Slymeball/figura-faq/wiki/How-do-I-make-an-animated-texture)
 - [I don't know how to code in Lua. How do I learn?](https://github.com/Slymeball/figura-faq/wiki/I-don't-know-how-to-code-in-Lua.-How-do-I-learn)
 - [My avatar always errors on the first line, despite the error occurring on a different line. Why is this?](https://github.com/Slymeball/figura-faq/wiki/My-avatar-always-errors-on-the-first-line,-despite-the-error-occurring-on-a-different-line.-Why-is-this)
+- [How do I use pings?](https://github.com/Slymeball/figura-faq/wiki/How-do-I-use-pings%3F)
 
 ### Backend Questions
 
