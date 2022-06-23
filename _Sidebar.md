@@ -1,6 +1,7 @@
 # General Questions
 - [Why doesn't Optifine work with Figura?](https://github.com/Slymeball/figura-faq/wiki/Why-doesn't-Optifine-work-with-Figura%3F)
 - [Where can I find avatars to download?](https://github.com/Slymeball/figura-faq/wiki/Where-can-I-find-avatars-to-download%3F)
+- [Where can I find documentation for the rewrite?](https://github.com/Slymeball/figura-faq/wiki/Where-can-I-find-documentation-for-the-rewrite%3F)
 
 # Modelling Questions
 - [What part names should I use for my avatar?](https://github.com/Slymeball/figura-faq/wiki/What-part-names-should-I-use-for-my-avatar%3F)
