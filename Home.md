@@ -25,3 +25,4 @@ This FAQ is mostly based upon the FAQ system used on [Moonlight's discord server
 ### Backend Questions
 - [I cannot connect to the backend! Is the backend down?](https://github.com/Slymeball/figura-faq/wiki/I-cannot-connect-to-the-backend!-Is-the-backend-down%3F)
 - [Figura says there's "not enough space on server." What does this mean?](https://github.com/Slymeball/figura-faq/wiki/Figura-says-there's-%22not-enough-space-on-server.%22-What-does-this-mean%3F)
+- [When trying to delete my avatar, a toast appears saying "lol nope." What does this mean?](https://github.com/Slymeball/figura-faq/wiki/When-trying-to-delete-my-avatar,-a-toast-appears-saying-%22lol-nope.%22-What-does-this-mean%3F)
