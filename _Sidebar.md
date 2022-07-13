@@ -2,6 +2,7 @@
 - [Why doesn't Optifine work with Figura?](https://github.com/Slymeball/figura-faq/wiki/Why-doesn't-Optifine-work-with-Figura%3F)
 - [Where can I find avatars to download?](https://github.com/Slymeball/figura-faq/wiki/Where-can-I-find-avatars-to-download%3F)
 - [Where can I find documentation for the rewrite?](https://github.com/Slymeball/figura-faq/wiki/Where-can-I-find-documentation-for-the-rewrite%3F)
+- [My avatar doesn't show up in Figura, even though it's in the correct spot. Why is this?](https://github.com/Slymeball/figura-faq/wiki/My-avatar-doesn't-show-up-in-Figura,-even-though-it's-in-the-correct-spot.-Why-is-this%3F)
 
 # Modelling Questions
 - [What part names should I use for my avatar?](https://github.com/Slymeball/figura-faq/wiki/What-part-names-should-I-use-for-my-avatar%3F)
