@@ -1,3 +1,4 @@
+# (Unofficial) Figura FAQ
 - [Home](https://github.com/Slymeball/figura-faq/wiki)
 - [Community Links](https://github.com/Slymeball/figura-faq/wiki/Community-Links)
 
