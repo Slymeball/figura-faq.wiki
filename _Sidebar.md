@@ -1,3 +1,6 @@
+- [Home](https://github.com/Slymeball/figura-faq/wiki)
+- [Community Links](https://github.com/Slymeball/figura-faq/wiki/Community-Links)
+
 # General Questions
 - [Why doesn't Optifine work with Figura?](https://github.com/Slymeball/figura-faq/wiki/Why-doesn't-Optifine-work-with-Figura%3F)
 - [Where can I find avatars to download?](https://github.com/Slymeball/figura-faq/wiki/Where-can-I-find-avatars-to-download%3F)
