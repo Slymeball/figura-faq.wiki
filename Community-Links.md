@@ -1,3 +1,5 @@
+If you have a link you believe should be added, shoot me a DM on Discord @Slyme#2894.
+
 ## Mod Pages
 - Curseforge: <https://curseforge.com/minecraft/mc-mods/figura>
 - Modrinth: <https://modrinth.com/mod/figura>
