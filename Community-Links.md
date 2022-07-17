@@ -20,3 +20,4 @@ If you have a link you believe should be added, shoot me a DM on Discord @Slyme#
 - Figura Rewrite Docs: <https://applejuiceyy.github.io/figs>
     - Although this resource is unofficial, it *does* use the documentation from in-game.
 - Chloe's Rewrite Tutorial: <https://www.youtube.com/playlist?list=PLNz7v2g2SFA8lOQUDS4z4-gIDLi_dWAhl>
+- Manuel_'s VSCode Extension: <https://marketplace.visualstudio.com/items?itemName=Manuel-Underscore.figura>
